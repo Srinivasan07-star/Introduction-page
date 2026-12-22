@@ -1,0 +1,13 @@
+body{
+    background-color: #F8FAFC;
+}
+.container{
+    display: block;
+    width: 200px;
+    margin-left: 16px;
+    margin-right: 24px;
+    padding-top: 48px;
+    padding-bottom: 64px;
+    border: 0px solid #ccc;
+    border-radius: 8px;
+}
