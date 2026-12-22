@@ -11,4 +11,4 @@ A simple, responsive personal introduction page built with HTML and CSS to share
 ```text
 .
 ├── index.html
-├── styles.css
+├── style.css
