@@ -4,7 +4,7 @@ A simple, responsive personal introduction page built with HTML and CSS to share
 
 ## Features
 - Clean semantic HTML structure
-- Custom CSS styling (colors, typography, layout, and hover states)
+- Custom CSS styling (colours, typography and layout)
 - Dedicated sections for bio, skills/interests, and hobbies
 
 ## Project Structure
